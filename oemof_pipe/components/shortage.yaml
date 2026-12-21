@@ -34,10 +34,26 @@ attributes:
     unit: MW
     description: Maximum allowed shortage which is unlimited if left empty and invest
       applies
+  capacity_cost:
+    type: float
+    unit: Eur/MW
+    description: Annualized costs of capacity expansion
+  fixed_costs:
+    type: float
+    unit: Eur/MWh
+    description: Cost per unit of used fuel
   marginal_cost:
     type: float
     unit: Eur/MWh
     description: Marginal cost
+  expandable:
+    type: boolean
+    unit: n/a
+    description: Capacity can be expanded
+  capacity_potential:
+    type: float
+    unit: MW
+    description: Maximum invest capacity in unit of output capacity
   output_parameters:
     type: dict
     unit: n/a
